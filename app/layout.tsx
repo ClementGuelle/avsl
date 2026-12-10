@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import '@/app/ui/global.css';
 import { inter } from '@/app/ui/fonts';
+import NavBar from '@/app/ui/navBar';
   
 export const metadata: Metadata = {
   title: "AVSL",
@@ -14,7 +15,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="fr">
-      <body className={`${inter.className} antialiased`}>{children}</body>
+      <body className={`${inter.className} antialiased`}>
+        <NavBar />
+        {children}
+      </body>
     </html>
   );
 }
