@@ -12,12 +12,14 @@ export default function NavBar() {
 
     return (
     <>
-      <button
-        onClick={() => setIsOpen(true)}
-        className="rounded-lg bg-blue-600 px-4 py-2 text-white hover:bg-blue-700"
-      >
-        <Bars3Icon className="h-6 w-6" />
-      </button>
+      <div className="bg-white flex items-center justify-between p-5">
+        <button
+          onClick={() => setIsOpen(true)}
+          className="rounded-lg bg-blue-600 px-4 py-2 text-white hover:bg-blue-700"
+        >
+          <Bars3Icon className="h-6 w-6" />
+        </button>
+      </div>
 
       <OffCanva
         isOpen={isOpen}
