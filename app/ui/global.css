@@ -16,6 +16,7 @@
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
+    --background_cards: #bcf398;
   }
 }
 
@@ -25,4 +26,8 @@ p {
 
 h1 {
   font-size: 4rem;
+}
+
+.background_cards {
+  background-color: var(--background_cards);
 }
