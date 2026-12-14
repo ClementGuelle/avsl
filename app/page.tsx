@@ -19,7 +19,7 @@ export default function Home() {
       </div>
 
       <div className="px-6 lg:px-0 flex flex-col items-center py-5">
-        <h1 className={`${allura.className} antialiased`}> Événements en approche !</h1>
+        <h1 className={`${allura.className} antialiased`}> Événements en approche</h1>
         <SoonEventsCards />
         <Link href="/evenements" className="underline mt-5">
           Voir plus d'évènements
