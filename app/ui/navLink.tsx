@@ -5,6 +5,8 @@ import {
   CalendarDaysIcon,
   UserIcon,
   SquaresPlusIcon,
+  TicketIcon,
+  ClipboardDocumentCheckIcon,
 } from '@heroicons/react/24/outline';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
@@ -12,7 +14,8 @@ import clsx from 'clsx';
 
 const links = [
   { name: 'Accueil', href: '/', icon: HomeIcon },
-  { name: 'Réservation', href: '/reservation', icon: CalendarDaysIcon, },
+  { name: 'Évènement', href: '/event', icon: TicketIcon },
+  { name: 'Mes réservations', href: '/reservation', icon: ClipboardDocumentCheckIcon, },
   { name: 'Compte', href: '/compte', icon: UserIcon },
   { name: 'Admin', href: '/admin', icon: SquaresPlusIcon },
 ];
