@@ -38,7 +38,7 @@ export function DefaultCarousel({ children }: { children: React.ReactNode }) {
 }, [emblaApi])
 
   return (
-    <div>
+    <>
       <div className="overflow-hidden mt-5 rounded-lg border-2 border-black" ref={emblaRef}>
         <div className="flex touch-action: pan-y pinch-zoom lg:max-w-4xl">
           { children }
@@ -57,7 +57,7 @@ export function DefaultCarousel({ children }: { children: React.ReactNode }) {
           <ArrowRightIcon className="h-6 w-6" />
         </button>
       </div>
-    </div>
+    </>
   )
 }
 

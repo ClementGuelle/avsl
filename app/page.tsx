@@ -1,5 +1,7 @@
 import { allura } from '@/app/ui/fonts';
 import { SpecialEventCarousel } from '@/app/ui/carousel';
+import { SoonEventsCards } from './ui/eventsCards';
+import Link from 'next/link';
 
 export default function Home() {
   return (
@@ -18,9 +20,11 @@ export default function Home() {
 
       <div className="px-6 lg:px-0 flex flex-col items-center py-5">
         <h1 className={`${allura.className} antialiased`}> Événements en approche !</h1>
-        {/* <SoonEventsCards /> */}
+        <SoonEventsCards />
+        <Link href="/evenements" className="underline mt-5">
+          Voir plus d'évènements
+        </Link>
       </div>
-
     </>
   );
 }
